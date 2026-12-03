@@ -1,0 +1,125 @@
+%PDF-1.4
+%????
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [9 0 R 13 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Length 1193 >>
+stream
+BT /F2 15 Tf 0.07 0.09 0.15 rg 114.93 651.89 Td (Actividad 7: Mini Juego Piedra, Papel o Tijera con) Tj ET
+BT /F2 15 Tf 0.07 0.09 0.15 rg 217.36 629.89 Td (Persistencia de Datos) Tj ET
+BT /F1 12 Tf 0.25 0.28 0.35 rg 205.3 601.89 Td (Proyecto PIEDRAPAPELOTIJERA) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 201.78 557.89 Td (Santino Laudati - 5to Anio 3ra Division) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 183.13 539.89 Td (E.E.S.T. N.o 1 "Eduardo Ader" - Vicente Lopez) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 157.23 521.89 Td (Laboratorio de Programacion \(LPR\) - 5to 3ra Grupos A-B) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 109.98 503.89 Td (Docentes: Prof. Mansilla Munoz York Elias y Prof. Yamil De Jesus Ganduglia) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 251.66 485.89 Td (Ciclo Lectivo 2026) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 151.07 467.89 Td (Cuenta de GitHub: SantinoLaudati \(santilaudati@gmail.com\)) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 136.33 443.89 Td (Repositorio: ) Tj ET
+BT /F1 11 Tf 0.11 0.31 0.85 rg 198.37 443.89 Td (https://github.com/SantinoLaudati/Piedrapapelotijera) Tj ET
+0.11 0.31 0.85 RG 0.6 w 198.37 441.89 m 458.96 441.89 l S
+BT /F1 10 Tf 0.2 0.2 0.2 rg 517.98 799.89 Td (1) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [198.37 440.89 458.96 454.89] /Border [0 0 0] /A << /S /URI /URI (https://github.com/SantinoLaudati/Piedrapapelotijera) >> >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >>  >> /Contents 7 0 R /Annots [8 0 R] >>
+endobj
+10 0 obj
+<< /Length 4553 >>
+stream
+BT /F2 12 Tf 0.07 0.09 0.15 rg 261.8 763.89 Td (Introduccion) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 94 743.89 Td (La Actividad 7 aborda la diferencia entre memoria RAM volatil y almacenamiento) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 727.39 Td (secundario persistente en disco mediante la biblioteca <fstream> y estructuras de datos) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 710.89 Td (\(struct\) en C++, implementando un juego contra la consola cuyo historial se resguarda en) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 694.39 Td (data/historial_partidas.txt.) Tj ET
+BT /F2 12 Tf 0.07 0.09 0.15 rg 267.88 667.89 Td (Desarrollo) Tj ET
+BT /F2 11.5 Tf 0.12 0.23 0.54 rg 72 641.89 Td (Persistencia CSV y mejoras de robustez) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 94 624.89 Td (La estructura Partida agrupa idPartida, jugador, eleccionJugador, eleccionIA y) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 608.39 Td (resultado. Se incorporaron contarPartidasEnDisco\(\) para continuar la numeracion entre) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 591.89 Td (ejecuciones, validacion de jugada \(1-3\) y limpiarEntrada\(\) para evitar errores de cin ante) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 575.39 Td (texto.) Tj ET
+BT /F2 11.5 Tf 0.12 0.23 0.54 rg 72 548.89 Td (Cuestionario Tecnico de Control) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 531.89 Td (1. RAM vs. Disco:) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 196.32 531.89 Td (Al cerrar el ejecutable se libera la memoria RAM volatil, pero los) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 515.39 Td (registros escritos con ofstream en data/historial_partidas.txt permanecen en disco y) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 498.89 Td (pueden leerse nuevamente desde la Opcion 2.) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 478.39 Td (2. Uso de ios::app:) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 199.68 478.39 Td (Sin la bandera ios::app, ofstream sobrescribiria y truncaria el) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 461.89 Td (archivo en cada partida, perdiendo todo el historial previo.) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 441.39 Td (3. Manejo del Bufer \(cin.ignore\(\)\):) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 279.65 441.39 Td (Limpia el salto de linea \\n dejado por cin >> opcion) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 424.89 Td (antes de invocar getline\(cin, p.jugador\), evitando que se saltee el ingreso del nombre.) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 404.39 Td (4. Agrupacion con struct:) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 234.69 404.39 Td (Reunir los 5 campos en struct Partida permite transferir un) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 387.89 Td (unico parametro const Partida& p a guardarEnDisco\(\), mejorando la claridad y) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 371.39 Td (mantenibilidad.) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 350.89 Td (5. Aplicacion al P.I.A.:) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 219.58 350.89 Td (La misma logica de apertura con ios::app y formato delimitado) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 334.39 Td (por comas permite guardar logs de eventos o lecturas de sensores del Proyecto Integrador) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 317.89 Td (Anual en archivos .txt o .csv.) Tj ET
+BT /F2 12 Tf 0.07 0.09 0.15 rg 265.4 291.39 Td (Conclusion) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 94 271.39 Td (El manejo de flujos fstream combinado con struct permite construir aplicaciones) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 254.89 Td (capaces de conservar informacion permanente entre sesiones de uso.) Tj ET
+BT /F2 12 Tf 0.07 0.09 0.15 rg 262.78 228.39 Td (Referencias) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 72 208.39 Td (American Psychological Association. \(2020\). Publication manual of the American Psychological) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 94 192.39 Td (Association \(7.a ed.\). ) Tj ET
+BT /F1 10.5 Tf 0.11 0.31 0.85 rg 196.38 192.39 Td (https://doi.org/10.1037/0000165-000) Tj ET
+0.11 0.31 0.85 RG 0.5 w 196.38 190.89 m 366.69 190.89 l S
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 72 172.39 Td (Laudati, S. \(2026\). Piedrapapelotijera [Repositorio de codigo fuente]. GitHub.) Tj ET
+BT /F1 10.5 Tf 0.11 0.31 0.85 rg 94 156.39 Td (https://github.com/SantinoLaudati/Piedrapapelotijera) Tj ET
+0.11 0.31 0.85 RG 0.5 w 94 154.89 m 342.75 154.89 l S
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 72 136.39 Td (Mansilla Munoz, Y. E. \(2026\). Actividad 7: Mini juego Piedra, papel o tijera con persistencia de) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 94 120.39 Td (datos [Material de clase]. E.E.S.T. N.o 1 Eduardo Ader.) Tj ET
+BT /F1 10 Tf 0.2 0.2 0.2 rg 517.98 799.89 Td (2) Tj ET
+
+endstream
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [196.38 190.39 366.69 203.39] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1037/0000165-000) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [94 154.39 342.75 167.39] /Border [0 0 0] /A << /S /URI /URI (https://github.com/SantinoLaudati/Piedrapapelotijera) >> >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >>  >> /Contents 10 0 R /Annots [11 0 R 12 0 R] >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000128 00000 n 
+0000000225 00000 n 
+0000000327 00000 n 
+0000000432 00000 n 
+0000000527 00000 n 
+0000001772 00000 n 
+0000001950 00000 n 
+0000002129 00000 n 
+0000006735 00000 n 
+0000006897 00000 n 
+0000007072 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+7261
+%%EOF

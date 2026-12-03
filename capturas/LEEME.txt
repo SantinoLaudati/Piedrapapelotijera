@@ -1,0 +1,5 @@
+Capturas requeridas para la Actividad 7:
+- jugada_consola.png: Terminal jugando una partida (Opcion 1).
+- historial_persistido.png: Cerrando y volviendo a abrir el ejecutable para mostrar la Opcion 2.
+- archivo_disco.png: Archivo data/historial_partidas.txt abierto con los registros guardados.
+- git_remote_dual.png: Terminal mostrando git remote -v con GitHub y GitLab (si aplica Dual-Remote).

@@ -1,0 +1,55 @@
+%PDF-1.4
+%????
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [8 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Length 989 >>
+stream
+BT /F2 9 Tf 0.12 0.25 0.69 rg 56.7 785.19 Td (MANUAL DEL USUARIO) Tj ET
+BT /F2 15 Tf 0.07 0.09 0.15 rg 56.7 767.19 Td (Piedra, Papel o Tijera) Tj ET
+BT /F3 10.5 Tf 0.3 0.33 0.4 rg 56.7 747.19 Td (Guia para jugar y consultar el historial) Tj ET
+BT /F1 9.5 Tf 0.25 0.28 0.35 rg 56.7 732.19 Td (Estudiante: Santino Laudati \(5to 3ra\) | E.E.S.T. N.o 1 'Eduardo Ader' | GitHub: SantinoLaudati/Piedrapapelotijera) Tj ET
+0.12 0.25 0.69 RG 1.5 w 56.7 722.19 m 538.58 722.19 l S
+BT /F2 11.5 Tf 0.12 0.23 0.54 rg 56.7 700.19 Td (1. Menu principal) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 56.7 683.19 Td (Ejecutar desde la raiz: .\\src\\piedrapapelotijera.exe. Opcion 1: Jugar una partida contra la IA \(1 Piedra,) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 56.7 668.19 Td (2 Papel, 3 Tijera\). Opcion 2: Consultar el historial guardado en data/historial_partidas.txt. Opcion 3:) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 56.7 653.19 Td (Salir.) Tj ET
+BT /F1 10 Tf 0.2 0.2 0.2 rg 533.28 799.89 Td (1) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >>  >> /Contents 7 0 R  >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000425 00000 n 
+0000000520 00000 n 
+0000001560 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+1724
+%%EOF
