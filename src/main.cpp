@@ -1,0 +1,204 @@
+/*
+  ====================================================================
+  Materia: Laboratorio de Programacion (LPR) -- 5° Anio
+  Institucion: E.E.S.T. N° 1 "Eduardo Ader" -- Vicente Lopez
+  Archivo: src/main.cpp
+  Actividad 7: Mini Juego Piedra, Papel o Tijera + Persistencia en Disco
+  Estudiante: Santino Laudati - 5to 3ra
+  GitHub: SantinoLaudati
+  ====================================================================
+*/
+#include <iostream>
+#include <fstream>
+#include <string>
+#include <limits>
+#include <cstdlib>
+#include <ctime>
+using namespace std;
+
+// Ruta del archivo persistente relativa a la raiz del proyecto
+const string RUTA_HISTORIAL = "data/historial_partidas.txt";
+
+// 1. Estructura de datos para representar una partida
+struct Partida {
+    int idPartida;
+    string jugador;
+    string eleccionJugador;
+    string eleccionIA;
+    string resultado;
+};
+
+// Prototipos de funciones modulares
+void jugarPartida(int& contadorID);
+void guardarEnDisco(const Partida& p);
+void leerHistorialDisco();
+int contarPartidasEnDisco();
+void limpiarEntrada();
+
+int main() {
+    // Inicializar la semilla para los numeros aleatorios de la IA
+    srand(time(0));
+
+    // Continuar la numeracion desde la cantidad de partidas persistidas
+    int contadorID = contarPartidasEnDisco() + 1;
+    int opcion = 0;
+
+    cout << "=====================================================" << endl;
+    cout << "  LPR 2026 - ACTIVIDAD 7: PIEDRA, PAPEL O TIJERA     " << endl;
+    cout << "  Estudiante: Santino Laudati - 5to 3ra              " << endl;
+    cout << "=====================================================" << endl;
+
+    do {
+        cout << "\n--- MENU PRINCIPAL DE JUEGO Y PERSISTENCIA ---" << endl;
+        cout << "1. Jugar Partida (Piedra, Papel o Tijera)" << endl;
+        cout << "2. Ver Historial de Partidas Guardadas en Disco (.txt)" << endl;
+        cout << "3. Salir del Sistema" << endl;
+        cout << "Ingrese una opcion (1-3): ";
+        cin >> opcion;
+
+        if (cin.fail()) {
+            limpiarEntrada();
+            opcion = 0;
+        }
+
+        if (opcion == 1) {
+            jugarPartida(contadorID);
+        }
+        else if (opcion == 2) {
+            leerHistorialDisco();
+        }
+        else if (opcion == 3) {
+            cout << "\n[SISTEMA] Saliendo del programa... Datos resguardados en disco." << endl;
+        }
+        else {
+            cout << "\n[ERROR] Opcion invalida. Reintente." << endl;
+        }
+    } while (opcion != 3);
+
+    return 0;
+}
+
+void limpiarEntrada() {
+    cin.clear();
+    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+}
+
+void jugarPartida(int& contadorID) {
+    Partida p;
+    p.idPartida = contadorID++;
+
+    cout << "\n--- NUEVA PARTIDA #" << p.idPartida << " ---" << endl;
+    cout << "Ingrese su Nombre / Nickname: ";
+    cin.ignore(); // Limpieza de bufer antes de getline
+    getline(cin, p.jugador);
+
+    int opcJugador = 0;
+    do {
+        cout << "\nElija su jugada:" << endl;
+        cout << "1. Piedra" << endl;
+        cout << "2. Papel" << endl;
+        cout << "3. Tijera" << endl;
+        cout << "Opcion (1-3): ";
+        cin >> opcJugador;
+        if (cin.fail()) {
+            limpiarEntrada();
+            opcJugador = 0;
+        }
+        if (opcJugador < 1 || opcJugador > 3) {
+            cout << "[ERROR] Jugada invalida. Elija 1, 2 o 3." << endl;
+        }
+    } while (opcJugador < 1 || opcJugador > 3);
+
+    if (opcJugador == 1) p.eleccionJugador = "Piedra";
+    else if (opcJugador == 2) p.eleccionJugador = "Papel";
+    else p.eleccionJugador = "Tijera";
+
+    int opcIA = (rand() % 3) + 1;
+    if (opcIA == 1) p.eleccionIA = "Piedra";
+    else if (opcIA == 2) p.eleccionIA = "Papel";
+    else p.eleccionIA = "Tijera";
+
+    cout << "\n[JUGADA] " << p.jugador << " eligio: " << p.eleccionJugador << endl;
+    cout << "[JUGADA] La IA eligio: " << p.eleccionIA << endl;
+
+    if (p.eleccionJugador == p.eleccionIA) {
+        p.resultado = "Empate";
+    }
+    else if ((p.eleccionJugador == "Piedra" && p.eleccionIA == "Tijera") ||
+             (p.eleccionJugador == "Papel" && p.eleccionIA == "Piedra") ||
+             (p.eleccionJugador == "Tijera" && p.eleccionIA == "Papel")) {
+        p.resultado = "Victoria";
+    }
+    else {
+        p.resultado = "Derrota";
+    }
+
+    cout << "=> RESULTADO: " << p.resultado << "!" << endl;
+    guardarEnDisco(p);
+}
+
+void guardarEnDisco(const Partida& p) {
+    // ios::app agrega al final sin borrar partidas anteriores
+    ofstream archivo(RUTA_HISTORIAL, ios::app);
+
+    if (!archivo.is_open()) {
+        cerr << "[ERROR] No se pudo abrir el archivo para guardar la partida." << endl;
+        return;
+    }
+
+    archivo << p.idPartida << ","
+            << p.jugador << ","
+            << p.eleccionJugador << ","
+            << p.eleccionIA << ","
+            << p.resultado << endl;
+
+    archivo.close();
+    cout << "[DISCO] Partida resguardada con exito en '" << RUTA_HISTORIAL << "'." << endl;
+}
+
+void leerHistorialDisco() {
+    ifstream archivo(RUTA_HISTORIAL);
+
+    if (!archivo.is_open()) {
+        cout << "\n[AVISO] Aun no existen partidas guardadas en disco." << endl;
+        return;
+    }
+
+    cout << "\n=====================================================" << endl;
+    cout << "    HISTORIAL DE PARTIDAS RECUPERADO DESDE DISCO     " << endl;
+    cout << "=====================================================" << endl;
+
+    string idStr, jugador, elJug, elIA, resultado;
+    int total = 0;
+
+    while (getline(archivo, idStr, ',') &&
+           getline(archivo, jugador, ',') &&
+           getline(archivo, elJug, ',') &&
+           getline(archivo, elIA, ',') &&
+           getline(archivo, resultado)) {
+        total++;
+        cout << "Partida #" << idStr
+             << " | Jugador: " << jugador
+             << " | " << elJug << " vs " << elIA
+             << " | Resultado: " << resultado << endl;
+    }
+
+    archivo.close();
+
+    if (total == 0) {
+        cout << "[AVISO] El archivo de historial esta vacio." << endl;
+    } else {
+        cout << "\n[SISTEMA] Total de registros leidos desde disco: " << total << endl;
+    }
+    cout << "=====================================================" << endl;
+}
+
+int contarPartidasEnDisco() {
+    ifstream archivo(RUTA_HISTORIAL);
+    int total = 0;
+    string linea;
+    while (getline(archivo, linea)) {
+        if (!linea.empty()) total++;
+    }
+    return total;
+}
